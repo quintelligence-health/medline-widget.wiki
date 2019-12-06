@@ -9,13 +9,13 @@ To use this widget the user must do as follows:
 
 - Chose the MELINE Widget from the Widget drop down menu
 
-![Screenshot of the MEDLINE widget](https://github.com/joaopitacosta/images/blob/master/medline1.png)
+![Screenshot of the MEDLINE widget](https://github.com/joaopitacosta/images/blob/master/medlinew1.png)
 
 - Type your search keywords in the search box 
 - Move the red pointer over the keywords in the wordcloud that are most related to your interests
 
-![Screenshot of the MEDLINE widget](https://github.com/joaopitacosta/images/blob/master/medline2.png)
+![Screenshot of the MEDLINE widget](https://github.com/joaopitacosta/images/blob/master/medlinew2.png)
 
 - Click on the title of the articles that you are interested in and you will be redirected to the appropriate article page in PubMed 
 
-![Screenshot of the MEDLINE widget](https://github.com/joaopitacosta/images/blob/master/medline3.png)
+![Screenshot of the MEDLINE widget](https://github.com/joaopitacosta/images/blob/master/medlinew3.png)
