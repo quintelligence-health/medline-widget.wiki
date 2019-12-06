@@ -19,3 +19,5 @@ To use this widget the user must do as follows:
 - Click on the title of the articles that you are interested in and you will be redirected to the appropriate article page in PubMed 
 
 ![Screenshot of the MEDLINE widget](https://github.com/joaopitacosta/images/blob/master/medlinew3.png)
+
+This widget is using the [Lucene Query Syntax](http://www.lucenetutorial.com/lucene-query-syntax.html) through the [elasticSearch API](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-uri-request.html), allowing for powerful queries when searching for the topic of interest, including a range of operators.
