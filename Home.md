@@ -20,4 +20,7 @@ To use this widget the user must do as follows:
 
 ![Screenshot of the MEDLINE widget](https://github.com/joaopitacosta/images/blob/master/medlinew3.png)
 
-This widget is using the [Lucene Query Syntax](http://www.lucenetutorial.com/lucene-query-syntax.html) through the [elasticSearch API](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-uri-request.html), allowing for powerful queries when searching for the topic of interest, including a range of operators.
+This widget is using the [Lucene Query Syntax](http://www.lucenetutorial.com/lucene-query-syntax.html) through the [elasticSearch API](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-uri-request.html), allowing for powerful queries when searching for the topic of interest, including a range of operators. Examples of these are:
+
+(i) <MeshHeadingList.desc:"public health"> to sample all the articles that include the MeSH heading descriptor ["public health"](https://www.ncbi.nlm.nih.gov/mesh/68011634)
+(ii) <"public+health" AND NOT disease> to sample all the articles with the key phrase "public+health" not including the key word "disease"
