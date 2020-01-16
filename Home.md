@@ -28,4 +28,6 @@ to sample all the articles that include the MeSH heading descriptor ["public hea
 
 `"public+health" AND NOT disease `
 
-to sample all the articles with the key phrase "public+health" not including the key word "disease"
+to sample all the articles with the key phrase "public+health" not including the key word "disease".
+
+For more information on this service please contact joao.pitacosta@quintelligence.com.
