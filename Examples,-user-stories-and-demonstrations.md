@@ -12,4 +12,4 @@ The core system was developed by the AI Lab at the IJS and refocused by Quintell
 
 [![MIDAS MEDLINE Widget Demo](http://img.youtube.com/vi/kA-YsGw2qvU/0.jpg)](http://www.youtube.com/watch?v=kA-YsGw2qvU)
 
-Back to the [MEDLINE exploratory dashboard](https://github.com/quintelligence-health/medline-widget/wiki)
+Back to the [MEDLINE widget documentation](https://github.com/quintelligence-health/medline-widget/wiki)
