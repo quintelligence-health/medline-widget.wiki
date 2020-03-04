@@ -7,3 +7,9 @@ The portal SearchPoint exhibits the clustered keywords of a query on the MEDLINE
 - it can be used with any document set (public or private) that can be indexed, analyzed and visualized with this approach. 
 
 The core system was developed by the AI Lab at the IJS and refocused by Quintelligence within the MIDAS project to analyze the MEDLINE dataset. It can be implemented in premises to work with proprietary data. It is currently available as Open Source under the BSD license.
+
+### MIDAS MEDLINE Widget Demo
+
+[![MIDAS MEDLINE Widget Demo](http://img.youtube.com/vi/kA-YsGw2qvU/0.jpg)](http://www.youtube.com/watch?v=kA-YsGw2qvU)
+
+Back to the [MEDLINE exploratory dashboard](https://github.com/quintelligence-health/medline-dashboard/wiki/MEDLINE-exploratory-dashboard)
